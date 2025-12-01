@@ -11,3 +11,9 @@ testing = show results for 10 unique test images/videos and show the input and t
 https://drive.google.com/drive/folders/15SseO7t-9PGugpMY1TisGxZGIhjJkK50?usp=sharing
 
 The data we used in training Google Gemini were various images of foods in various stages of decay. Along with the images we added labels to each image that listed names of the foods that the images contained, a description of what they were afflicted with (whether they were fine, rotting, held mold, etc.), and the level of edibility of each food item in said image.
+
+# Results
+
+![IMG-20251128-WA0000](https://github.com/user-attachments/assets/6a6123a8-f6b4-477d-b49b-cb1d481af9bc)
+
+# Testing
