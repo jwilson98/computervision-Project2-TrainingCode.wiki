@@ -13,6 +13,7 @@ https://drive.google.com/drive/folders/15SseO7t-9PGugpMY1TisGxZGIhjJkK50?usp=sha
 The data we used in training Google Gemini were various images of foods in various stages of decay. Along with the images we added labels to each image that listed names of the foods that the images contained, a description of what they were afflicted with (whether they were fine, rotting, held mold, etc.), and the level of edibility of each food item in said image. The results of the food identification by Gemini would then be sent to SAM for segmentation.
 
 Sample Images:
+
 ![313](https://github.com/user-attachments/assets/19588f50-c05e-4017-9f9f-5de25a8ea4f1)
 
 ![304](https://github.com/user-attachments/assets/2ff2ef15-3ab4-41c1-9a3a-ac5f6bc40e0b)
