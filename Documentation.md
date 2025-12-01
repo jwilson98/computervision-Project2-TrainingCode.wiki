@@ -6,4 +6,8 @@ data = discuss showing examples of data used in training and contain links to go
 results = show the training graphs from tensorboard showing accuracy/loss curves as appropriate to your task
 
 testing = show results for 10 unique test images/videos and show the input and the results of classification/detection/etc. (as per your task)
- 
+
+ # Data
+https://drive.google.com/drive/folders/15SseO7t-9PGugpMY1TisGxZGIhjJkK50?usp=sharing
+
+The data we used in training Google Gemini were various images of foods in various stages of decay. Along with the images we added labels to each image that listed names of the foods that the images contained, a description of what they were afflicted with (whether they were fine, rotting, held mold, etc.), and the level of edibility of each food item in said image.
